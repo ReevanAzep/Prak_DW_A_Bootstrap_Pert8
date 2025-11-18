@@ -1,0 +1,115 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+  background-color: #f8f9fa;
+}
+
+.navbar {
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #c30000 !important; /* Toyota red */
+}
+
+.nav-link {
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #c30000 !important;
+}
+
+.btn-danger {
+  background-color: #c30000;
+  border-color: #c30000;
+}
+
+.btn-danger:hover {
+  background-color: #9b0000;
+  border-color: #9b0000;
+}
+
+.hero {
+  height: 90vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.55);
+  width: 100%;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+}
+
+.hero p {
+  font-size: 1.3rem;
+}
+
+#features .card {
+  border: none;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+#features .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+#models .card {
+  border: none;
+  border-radius: 12px;
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+#models .card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+#models .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+#contact input,
+#contact select,
+#contact textarea {
+  border-radius: 10px;
+}
+
+#contact button {
+  border-radius: 10px;
+}
+
+footer {
+  background: #111;
+  color: white;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 70vh;
+  }
+
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+  }
+}
